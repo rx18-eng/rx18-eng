@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="170" viewBox="0 0 320 170">
+  <rect x="0.5" y="0.5" width="319" height="169" rx="16" fill="#0f1a2e" stroke="#22324f"/>
+  <defs><clipPath id="c"><rect x="0.5" y="0.5" width="319" height="169" rx="16"/></clipPath></defs>
+  <rect x="0" y="0" width="320" height="6" fill="#f7931a" clip-path="url(#c)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <circle cx="40" cy="50" r="20" fill="#f7931a" opacity="0.15"/>
+    <text x="40" y="57" text-anchor="middle" fill="#f7931a" font-size="18" font-weight="700">₿</text>
+    <text x="72" y="45" fill="#f7931a" font-size="13" font-weight="600">Mentee · 2026</text>
+    <text x="72" y="66" fill="#ffffff" font-size="21" font-weight="700">Summer of Bitcoin</text>
+    <text x="22" y="112" fill="#c9d6ea" font-size="15">DMND</text>
+    <text x="22" y="138" fill="#8ea3c4" font-size="14">Stratum V2 mining dashboard</text>
+  </g>
+</svg>

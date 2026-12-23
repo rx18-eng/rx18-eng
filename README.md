@@ -1,43 +1,23 @@
-<h2>Hey, I'm Remo 👋</h2>
+<p align="center">
+  <img src="assets/banner.svg" alt="Remo Panda" width="100%">
+</p>
 
-```console
-$ kubectl get engineer remo -o yaml
-```
+<p align="center">
+  <img src="assets/lfx-mentee.svg" alt="LFX Mentee, CNCF Kyverno" width="32%">
+  <img src="assets/sob.svg" alt="Summer of Bitcoin Mentee, DMND" width="32%">
+  <img src="assets/lfx-mentor.svg" alt="LFX Mentor, CNCF Kyverno" width="32%">
+</p>
+<p align="center">
+  <img src="assets/reviewer.svg" alt="Kyverno Reviewer" width="32%">
+  <img src="assets/phoenix.svg" alt="Phoenix Collaborator, HSF CERN" width="32%">
+</p>
 
-```yaml
-apiVersion: oss.dev/v1
-kind: Engineer
-metadata:
-  name: remo
-  aka: Jyotiraditya Panda
-spec:
-  focus: [kubernetes, policy-as-code, cel, go, testing]
-  roles:
-    - Reviewer & CODEOWNER @ Kyverno (CNCF)    # /test/integration, /pkg/cel
-    - LFX Mentor @ Kyverno, Term 3 2026         # CEL policy decision logs
-    - Summer of Bitcoin 2026 @ DMND             # Stratum V2 mining dashboard
-status:
-  phase: Shipping
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+</p>
 
-### 📦 Highlights
-
-| | |
-|---|---|
-| ☸️ [Kyverno](https://github.com/kyverno/kyverno) | 75+ merged PRs, Reviewer since Sep 2026 |
-| 🧪 LFX Mentorship | Mentee in Term 1 2026, built Kyverno's envtest integration test framework, then came back as a mentor |
-| 📝 Kyverno proposals | [KDP #91](https://github.com/kyverno/KDP/pull/91) policy explainability, [KDP #92](https://github.com/kyverno/KDP/pull/92) policy safety analysis |
-| ⛏️ [DMND](https://github.com/dmnd-pool/sv2-ui) | Summer of Bitcoin 2026, Stratum V2 dashboard |
-| ⚛️ [HSF Phoenix](https://github.com/HSF/phoenix) | 25 merged PRs on the particle physics event display |
-
-### 🛠️ Stack
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-
-<sub>Earlier work lives on [@remo-lab](https://github.com/remo-lab).</sub>
+<p align="center"><sub>Earlier work lives on <a href="https://github.com/remo-lab">@remo-lab</a></sub></p>
