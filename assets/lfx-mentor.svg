@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="170" viewBox="0 0 320 170">
-  <rect x="0.5" y="0.5" width="319" height="169" rx="16" fill="#0f1a2e" stroke="#22324f"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="170" viewBox="0 0 320 170">
   <defs><clipPath id="c"><rect x="0.5" y="0.5" width="319" height="169" rx="16"/></clipPath></defs>
+  <rect x="0.5" y="0.5" width="319" height="169" rx="16" fill="#0f1a2e" stroke="#22324f"/>
   <rect x="0" y="0" width="320" height="6" fill="#7c5cff" clip-path="url(#c)"/>
+  <rect x="20" y="26" width="48" height="48" rx="12" fill="#ffffff"/>
+  <image x="26" y="32" width="36" height="36" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDEiIGhlaWdodD0iNDEiIHZpZXdCb3g9IjAgMCA0MSA0MSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzQ0NV8zMzU5KSI+CjxwYXRoIGQ9Ik04LjU2ODMzIDMyLjM4NTRWMTYuNDA2MkgwLjUyNjU1VjQwLjM3NDlIMjQuNTQ3NFYzMi4zODU0SDguNTY4MzNaIiBmaWxsPSIjMDA5NUZGIi8+CjxwYXRoIGQ9Ik00MC41MjY1IDAuMzc1SDAuNTI2NTVWMTIuMzg1NEg4LjUxNjExVjguNDE2NzdIMzIuNTM3VjMyLjM4NTRIMjguNTY4M1Y0MC4zNzVINDAuNTI2NVYwLjM3NVoiIGZpbGw9IiMwMDM0N0IiLz4KPC9nPgo8ZGVmcz4KPGNsaXBQYXRoIGlkPSJjbGlwMF80NDVfMzM1OSI+CjxyZWN0IHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgZmlsbD0id2hpdGUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuNTI2NTUgMC4zNzUpIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+Cg==" xlink:href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDEiIGhlaWdodD0iNDEiIHZpZXdCb3g9IjAgMCA0MSA0MSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzQ0NV8zMzU5KSI+CjxwYXRoIGQ9Ik04LjU2ODMzIDMyLjM4NTRWMTYuNDA2MkgwLjUyNjU1VjQwLjM3NDlIMjQuNTQ3NFYzMi4zODU0SDguNTY4MzNaIiBmaWxsPSIjMDA5NUZGIi8+CjxwYXRoIGQ9Ik00MC41MjY1IDAuMzc1SDAuNTI2NTVWMTIuMzg1NEg4LjUxNjExVjguNDE2NzdIMzIuNTM3VjMyLjM4NTRIMjguNTY4M1Y0MC4zNzVINDAuNTI2NVYwLjM3NVoiIGZpbGw9IiMwMDM0N0IiLz4KPC9nPgo8ZGVmcz4KPGNsaXBQYXRoIGlkPSJjbGlwMF80NDVfMzM1OSI+CjxyZWN0IHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgZmlsbD0id2hpdGUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuNTI2NTUgMC4zNzUpIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+Cg==" preserveAspectRatio="xMidYMid meet"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <circle cx="40" cy="50" r="20" fill="#7c5cff" opacity="0.15"/>
-    <text x="40" y="57" text-anchor="middle" fill="#7c5cff" font-size="12" font-weight="700">LFX</text>
-    <text x="72" y="45" fill="#7c5cff" font-size="13" font-weight="600">Mentor · Term 3 2026</text>
-    <text x="72" y="66" fill="#ffffff" font-size="21" font-weight="700">LFX Mentorship</text>
+    <text x="82" y="45" fill="#7c5cff" font-size="13" font-weight="600">Mentor · Term 3 2026</text>
+    <text x="82" y="67" fill="#ffffff" font-size="21" font-weight="700">LFX Mentorship</text>
     <text x="22" y="112" fill="#c9d6ea" font-size="15">CNCF Kyverno</text>
     <text x="22" y="138" fill="#8ea3c4" font-size="14">CEL policy decision logs</text>
   </g>
