@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Remo Panda" width="100%">
+  <img src="assets/banner.svg?v=3" alt="Remo Panda" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/lfx-mentee.svg" alt="LFX Mentee, CNCF Kyverno" width="32%">
-  <img src="assets/sob.svg" alt="Summer of Bitcoin Mentee, DMND" width="32%">
-  <img src="assets/lfx-mentor.svg" alt="LFX Mentor, CNCF Kyverno" width="32%">
+  <img src="assets/lfx-mentee.svg?v=3" alt="LFX Mentee, CNCF Kyverno" width="32%">
+  <img src="assets/sob.svg?v=3" alt="Summer of Bitcoin Mentee, DMND" width="32%">
+  <img src="assets/lfx-mentor.svg?v=3" alt="LFX Mentor, CNCF Kyverno" width="32%">
 </p>
 <p align="center">
-  <img src="assets/reviewer.svg" alt="Kyverno Reviewer" width="32%">
-  <img src="assets/phoenix.svg" alt="Phoenix Collaborator, HSF CERN" width="32%">
+  <img src="assets/reviewer.svg?v=3" alt="Kyverno Reviewer" width="32%">
+  <img src="assets/phoenix.svg?v=3" alt="Phoenix Collaborator, HSF CERN" width="32%">
 </p>
 
 <p align="center">
