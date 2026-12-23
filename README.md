@@ -3,7 +3,7 @@
 Cloud native, open source, and music.
 
 - 150+ merged PRs across open source, 75+ of them in CNCF projects
-- LFX Mentorship: mentee in Term 1 2026, mentor in Term 3 2026
+- LFX Mentorship at Kyverno: mentee in Term 1 2026, mentor in Term 3 2026
 - Summer of Bitcoin 2026 with DMND
 - Collaborator on Phoenix (HSF, CERN)
 - Reviewer and code owner at Kyverno
