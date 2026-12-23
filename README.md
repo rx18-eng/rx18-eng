@@ -1,5 +1,11 @@
-<p align="center">
-  <img src="assets/remo-music-comic.svg" alt="Remo Panda: 150+ merged open source PRs, 75+ in CNCF projects; LFX mentee and mentor, Summer of Bitcoin with DMND, Phoenix collaborator, Kyverno reviewer" width="100%">
-</p>
+<img src="assets/name.svg" alt="Remo Panda" height="70">
 
-<p align="center"><sub>Earlier work lives on <a href="https://github.com/remo-lab">@remo-lab</a></sub></p>
+Cloud native, open source, and music.
+
+- 150+ merged PRs across open source, 75+ of them in CNCF projects
+- LFX Mentorship: mentee in Term 1 2026, mentor in Term 3 2026
+- Summer of Bitcoin 2026 with DMND
+- Collaborator on Phoenix (HSF, CERN)
+- Reviewer and code owner at Kyverno
+
+<sub>Earlier work lives on [@remo-lab](https://github.com/remo-lab).</sub>
