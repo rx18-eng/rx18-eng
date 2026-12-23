@@ -8,7 +8,7 @@
   <rect width="1000" height="220" rx="18" fill="url(#grid)" opacity="0.55"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
     <text x="56" y="98" fill="#ffffff" font-size="50" font-weight="700">Remo Panda</text>
-    <text x="58" y="136" fill="#9fb3d1" font-size="20">Open source engineer · Kyverno reviewer</text>
+    <text x="58" y="136" fill="#9fb3d1" font-size="20">Cloud native · Open source</text>
     <rect x="58" y="158" width="150" height="4" rx="2" fill="url(#ln)"/>
   </g>
   <g stroke="#2a4a7f" stroke-width="2"><line x1="760" y1="110" x2="880" y2="110"/></g>
